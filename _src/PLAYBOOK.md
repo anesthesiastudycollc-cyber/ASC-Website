@@ -40,4 +40,12 @@ Owner: Andrea Regan, CAA (30+ yrs clinical anesthesia, AA program faculty). Audi
 | Sat Nov 21 | Quick Case | Preeclampsia, platelets 82k and falling. Epidural now? |
 | Mon Nov 23+ | Carousel option | Anesthesia Student Planner: a week inside (deferred) |
 | Wed Nov 25 | Quick Case | 82-year-old, burst suppression on EEG. Next move? |
+| Thu Dec 17 | Quick Case | Pericardial tamponade: fast, full and tight (10:00) |
+| Fri Dec 18 | Myth vs Fact carousel | ETCO2 vs PaCO2, atropine vs glyco, LA in infected tissue, rereading vs active recall (10:00) |
+| Sat Dec 19 | Quick Case | Airway fire during tonsillectomy (10:00) |
 After Nov 25: keep the same mix; pick topics from the strongest-performing themes and the ASC book list.
+
+## Myth vs Fact log (never repeat a myth within 8 weeks)
+gen.py supports slide kind "myth" (myth, fact, optional header/pearl).
+- Nov 27: pulse ox = ventilation; sugammadex reverses any blocker; higher MAC = stronger agent; any BP cuff size works. (Also avoid SpO2-100% myths until mid-Feb: Dec 14 "when the pulse ox lies" carousel.)
+- Dec 18: normal ETCO2 = normal PaCO2; atropine and glycopyrrolate interchangeable; more local anesthetic in infected tissue; rereading/highlighting is best study method.

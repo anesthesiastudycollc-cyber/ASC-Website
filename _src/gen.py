@@ -85,6 +85,31 @@ def slide(s, idx, n):
         y = text_block(d, (110, y + 30), s.get("body", ""), F("Medium", 48), NAVY, W - 220, 1.3)
         d.rounded_rectangle((110, 900, W - 110, 1010), radius=55, fill=PURPLE)
         d.text((W // 2, 955), s.get("button", "SAVE THIS POST"), font=F("ExtraBold", 42), fill=WHITE, anchor="mm")
+    elif kind == "myth":
+        GREEN, GREY = (46, 125, 50), (110, 120, 135)
+        def mbody(dd, y, draw=True):
+            if draw:
+                dd.rounded_rectangle((104, y, 294, y + 60), radius=30, fill=RED)
+                dd.text((199, y + 30), "MYTH", font=F("ExtraBold", 32), fill=WHITE, anchor="mm")
+            y = text_block(dd, (104, y + 84), s["myth"], F("SemiBold", 46), GREY, W - 208, 1.25) + 26
+            if draw:
+                dd.line((104, y, W - 104, y), fill=(220, 228, 238), width=3)
+            y += 34
+            if draw:
+                dd.rounded_rectangle((104, y, 294, y + 60), radius=30, fill=GREEN)
+                dd.text((199, y + 30), "FACT", font=F("ExtraBold", 32), fill=WHITE, anchor="mm")
+            y = text_block(dd, (104, y + 84), s["fact"], F("Bold", 50), NAVY, W - 208, 1.25) + 26
+            if s.get("pearl"):
+                pf = F("Bold", 42)
+                n = len(wrap(dd, "PEARL: " + s["pearl"], pf, W - 268))
+                dd.rounded_rectangle((104, y, W - 104, y + n * int(42 * 1.25) + 56), radius=24, fill=(255, 248, 204))
+                y = text_block(dd, (134, y + 28), "PEARL: " + s["pearl"], pf, NAVY, W - 268) + 40
+            return y
+        hdr = 130 if s.get("header") else 50
+        h = mbody(ImageDraw.Draw(Image.new("RGB", (W, 4000))), 0) + hdr + 40
+        top = max(170, (H - h) // 2)
+        y = card(img, (60, top, W - 60, top + h), s.get("header"))
+        mbody(d, y)
     else:
         def body(dd, y):
             if s.get("big"):
@@ -198,6 +223,8 @@ def main(spec, outdir):
                 slide(s, i, len(p["slides"])).convert("RGB").save(os.path.join(out, f"slide{i}.jpg"), quality=92)
         else:
             reel(p, out)
+        if p.get("caption"):
+            open(os.path.join(out, "caption.txt"), "w").write(p["caption"])
         print("built", p["date"], p["format"])
 
 

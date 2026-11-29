@@ -1,0 +1,49 @@
+[
+ {
+  "date": "2026-12-17",
+  "format": "reel",
+  "vitals": [
+   {"label": "BP", "value": "82/60", "alarm": true},
+   {"label": "HR", "value": "124", "alarm": true},
+   {"label": "CVP", "value": "22", "alarm": true}
+  ],
+  "scene": "Pericardial window for a large effusion. Pulsus paradoxus, muffled heart sounds. Time to induce.",
+  "question": "Induction goal?",
+  "options": ["Slow the heart rate", "Fast, full and tight", "Diurese first", "High PEEP on the vent"],
+  "answer": "B. Fast, full and tight",
+  "why": "Tamponade limits filling, so cardiac output depends on heart rate, preload and vascular tone. Vasodilation and positive pressure can drop the BP fast. Prep and drape before induction, and keep spontaneous breathing until the pericardium is opened when you can.",
+  "pearl": "Bradycardia, fluid restriction and high airway pressure all make tamponade worse.",
+  "cta": "COMMENT YOUR PICK",
+  "caption": "Large effusion, pulsus paradoxus, BP 82/60 and HR 124. What is your induction goal for this pericardial window? 🫀\n\nComment your pick before the answer 👇\n\nTamponade squeezes the heart so it can't fill. Cardiac output now depends on heart rate, preload and vascular tone: keep it fast, full and tight. Vasodilating induction and positive-pressure ventilation can drop the BP quickly, so the surgeon is prepped and draped before induction, and many teams keep the patient breathing spontaneously until the pericardium is opened.\n\n📌 Save this for your cardiac rotation.\n\n📚 Go deeper with Anesthesia & Critical Care: Quick Charts at www.anesthesiastudyco.com 🔗 link in bio\n\n#Anesthesia #CardiacAnesthesia #Tamponade #Hemodynamics #CAA #CRNA #SRNA #QuickCase #AnesthesiaStudyCo"
+ },
+ {
+  "date": "2026-12-18",
+  "format": "carousel",
+  "slides": [
+   {"kind": "cover", "tag": "Myth vs. Fact", "title": "Which of these did you believe?", "sub": "4 myths that still trip up anesthesia students."},
+   {"kind": "myth", "header": "Myth #1", "myth": "A normal ETCO2 means the PaCO2 is normal.", "fact": "ETCO2 usually reads a few mmHg below PaCO2. The gap widens with more dead space: PE, low cardiac output, COPD.", "pearl": "Big or changing gap? Check an arterial blood gas."},
+   {"kind": "myth", "header": "Myth #2", "myth": "Atropine and glycopyrrolate are interchangeable.", "fact": "Atropine crosses the blood-brain barrier and acts faster. Glycopyrrolate does not cross, so no central effects."},
+   {"kind": "myth", "header": "Myth #3", "myth": "Infected tissue? Just inject more local anesthetic.", "fact": "Acidic, inflamed tissue keeps more of the drug ionized. Less crosses the nerve membrane, so the block is weaker."},
+   {"kind": "myth", "header": "Myth #4", "myth": "Rereading and highlighting is the best way to study.", "fact": "Active recall and spaced review beat rereading. Quiz yourself, then revisit it days later."},
+   {"kind": "cta", "title": "Which one did you believe?", "body": "Comment the number. Find study tools at www.anesthesiastudyco.com", "button": "SAVE FOR BOARDS"}
+  ],
+  "caption": "Be honest: which of these did you believe? 👀\n\nSwipe through 4 myths that still trip up anesthesia students: ETCO2 vs. PaCO2, atropine vs. glycopyrrolate, why local anesthetic struggles in infected tissue, and the study habit that feels productive but isn't.\n\nWhich one did you believe? Comment below 👇 and save this for boards.\n\n📚 Go deeper with Visual Anesthesia Medication Study Cards at www.anesthesiastudyco.com 🔗 link in bio\n\n#Anesthesia #AnesthesiaStudent #MythVsFact #Capnography #Pharmacology #StudyTips #CAA #CRNA #SRNA #AnesthesiaStudyCo"
+ },
+ {
+  "date": "2026-12-19",
+  "format": "reel",
+  "vitals": [
+   {"label": "FiO2", "value": "100%", "alarm": true},
+   {"label": "SpO2", "value": "99%"},
+   {"label": "HR", "value": "96"}
+  ],
+  "scene": "Tonsillectomy with cautery. A flash and smoke come from the mouth. The airway is on fire.",
+  "question": "First move?",
+  "options": ["Turn up the O2 flow", "Remove the tube, stop gas", "Finish the case fast", "Wait for the fire team"],
+  "answer": "B. Remove the tube, stop gas",
+  "why": "At the same time: remove the tube, stop all airway gas flow, remove sponges and other fuel, and pour saline into the airway. Then ventilate by mask, avoiding extra O2 and nitrous if possible, check the tube for missing pieces, and plan bronchoscopy.",
+  "pearl": "Prevention: keep the FiO2 as low as safely possible near any ignition source.",
+  "cta": "COMMENT YOUR PICK",
+  "caption": "Cautery near the airway, then a flash and smoke from the mouth. What is your first move? 🔥\n\nComment your pick before the answer 👇\n\nAirway fire: at the same time, remove the endotracheal tube, stop all airway gas flow, remove sponges and other flammable material, and pour saline into the airway. Once it's out, ventilate by mask while avoiding supplemental O2 and nitrous oxide if possible, check the tube for missing fragments, and plan bronchoscopy. Best of all, prevent it: keep the FiO2 as low as safely possible when an ignition source is near the airway.\n\n📌 Save this for your ENT rotation.\n\n📚 Go deeper with Anesthesia & Critical Care: Quick Charts at www.anesthesiastudyco.com 🔗 link in bio\n\n#Anesthesia #AirwayFire #PatientSafety #ENTAnesthesia #CAA #CRNA #SRNA #QuickCase #AnesthesiaStudyCo"
+ }
+]
