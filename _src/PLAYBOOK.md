@@ -18,6 +18,15 @@ Owner: Andrea Regan, CAA (30+ yrs clinical anesthesia, AA program faculty). Audi
 - Andrea approved (Nov 8): the 12:00 posts may share a date with her separate 7 PM board-style Reel series. Still never put two 12:00 posts on one date.
 - isAiGenerated false (programmatic graphics, no AI imagery). autoPublish true.
 
+## Writing skills (Andrea, Dec 2: use these on every autopilot run)
+The skills are in _src/skills/<name>/SKILL.md. Read the ones listed here before writing, and follow them.
+- Plan: ig-plan (pick topics from Metricool data).
+- Hooks: viral-hooks. Draft 3+ hooks per post, score them, and use the best. For Reels, also pick from the 26 formulas in ig-reel.
+- Writing: ig-reel for Reels, ig-carousel for carousels (including Myth vs Fact), ig-caption for every caption.
+- Final pass on every caption and slide: dumbify (target grade 8 or lower, keep clinical terms that teach), then anti-ai-writing, then ig-human.
+- Voice: if _src/voice-profile.md exists, write in that voice. If it doesn't, use the ig-human defaults. Don't create the profile without Andrea's own samples (see voice-dna).
+- Never let a skill override the Rules above: clinical accuracy, website first, the posting cap and no launch dates always win.
+
 ## Remaining calendar (adjust using last week's Metricool data)
 | Date | Format | Topic |
 | --- | --- | --- |
