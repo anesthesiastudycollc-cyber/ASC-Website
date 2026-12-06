@@ -51,10 +51,17 @@ The skills are in _src/skills/<name>/SKILL.md. Read the ones listed here before 
 | Wed Nov 25 | Quick Case | 82-year-old, burst suppression on EEG. Next move? |
 | Thu Dec 17 | Quick Case | Pericardial tamponade: fast, full and tight (10:00) |
 | Fri Dec 18 | Myth vs Fact carousel | ETCO2 vs PaCO2, atropine vs glyco, LA in infected tissue, rereading vs active recall (10:00) |
-| Sat Dec 19 | Quick Case | Airway fire during tonsillectomy (10:00) |
+| Sat Dec 19 | Quick Case | Airway fire during tonsillectomy (built, but not in the Metricool queue on Dec 6; media in 2026-12-19/) |
+| Sat Dec 19 | Quick Case | Pressure control: tidal volume drops 480 to 240 (10:00, folder 2026-12-19-vent) |
+| Mon Dec 21 | Quick Case | TACO vs TRALI during transfusion (10:00) |
+| Tue Dec 22 | Myth vs Fact carousel | Egg allergy/propofol, central line vs PIV flow, etomidate adrenal, all-nighters (10:00) |
+| Wed Dec 23 | Quick Case | Right mainstem intubation (10:00) |
+| Thu Dec 24 | Quick Case | Refractory hypotension on ACEi/ARB: vasopressin (10:00) |
+| Fri Dec 25 | Carousel | Volume control vs pressure control vs hybrid modes (10:00) |
 After Nov 25: keep the same mix; pick topics from the strongest-performing themes and the ASC book list.
 
 ## Myth vs Fact log (never repeat a myth within 8 weeks)
 gen.py supports slide kind "myth" (myth, fact, optional header/pearl).
 - Nov 27: pulse ox = ventilation; sugammadex reverses any blocker; higher MAC = stronger agent; any BP cuff size works. (Also avoid SpO2-100% myths until mid-Feb: Dec 14 "when the pulse ox lies" carousel.)
 - Dec 18: normal ETCO2 = normal PaCO2; atropine and glycopyrrolate interchangeable; more local anesthetic in infected tissue; rereading/highlighting is best study method.
+- Dec 22: egg allergy means no propofol; central line is always fastest for volume; etomidate has no downside; all-nighters help memory.

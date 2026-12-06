@@ -1,0 +1,96 @@
+[
+ {
+  "date": "2026-12-19",
+  "format": "reel",
+  "vitals": [
+   {"label": "Mode", "value": "PCV"},
+   {"label": "Vt", "value": "240", "alarm": true},
+   {"label": "SpO2", "value": "95%"}
+  ],
+  "scene": "Pressure control, same set pressure all case. The tidal volume just fell from 480 to 240.",
+  "question": "What does that tell you?",
+  "options": ["The vent is broken", "Lungs got stiffer or blocked", "The patient is too light", "Nothing, Vt drifts"],
+  "answer": "B. Lungs got stiffer or blocked",
+  "why": "In pressure control you set the pressure, so the volume is what changes. Volume falls when compliance drops or resistance rises: insufflation, steep Trendelenburg, a kinked or plugged tube, bronchospasm or a mainstem tube. Go to 100% O2, hand-bag to feel the lungs, then work from the tube to the patient.",
+  "pearl": "Pressure control: watch the volume. Volume control: watch the pressure.",
+  "cta": "COMMENT YOUR PICK",
+  "caption": "Same set pressure all case, and the tidal volume just dropped from 480 to 240. What is the vent telling you? 🫁\n\nComment your pick before the answer 👇\n\nIn pressure control, you set the pressure. The volume is what moves. So when the volume falls, the lungs got stiffer or something is blocking flow: insufflation, steep Trendelenburg, a kinked or plugged tube, bronchospasm, or a tube that slid into a mainstem.\n\nWhat I'd do: 100% O2, hand-bag so you can feel it, then check from the tube to the patient.\n\nPressure control, watch the volume. Volume control, watch the pressure.\n\n📌 Save this for your next vent check.\n\n📚 Go deeper with Anesthesia & Critical Care: Quick Charts at www.anesthesiastudyco.com 🔗 link in bio\n\nTeaching reference — not a medical directive.\n\n#Anesthesia #MechanicalVentilation #PressureControl #VentilatorModes #RespiratoryPhysiology #CAA #CRNA #SRNA #QuickCase #AnesthesiaStudyCo"
+ },
+ {
+  "date": "2026-12-21",
+  "format": "reel",
+  "vitals": [
+   {"label": "BP", "value": "168/94", "alarm": true},
+   {"label": "SpO2", "value": "88%", "alarm": true},
+   {"label": "HR", "value": "104"}
+  ],
+  "scene": "Third unit of blood. New crackles, neck veins full, SpO2 sliding. No fever.",
+  "question": "Likely cause?",
+  "options": ["TRALI", "TACO (volume overload)", "Hemolytic reaction", "Anaphylaxis"],
+  "answer": "B. TACO (volume overload)",
+  "why": "High BP, full neck veins and crackles point to circulatory overload. TRALI looks similar in the lungs but often brings low BP and fever, without volume overload. Either way: stop the transfusion, support oxygenation, and tell the blood bank. Diuretics help TACO, not TRALI.",
+  "pearl": "TACO: BP up, veins full. TRALI: BP often down, fever.",
+  "cta": "COMMENT YOUR PICK",
+  "caption": "Third unit of blood. BP 168/94, neck veins full, new crackles, SpO2 88%. TRALI or TACO? 🩸\n\nComment your pick before the answer 👇\n\nBoth flood the lungs. The clues are in the rest of the picture. TACO is volume overload: BP goes up and the neck veins fill. TRALI is lung injury: BP often drops and fever is common, with no sign of overload.\n\nEither way, stop the transfusion, support oxygenation and call the blood bank. Diuretics help TACO. They don't help TRALI.\n\n📌 Save this for your trauma rotation.\n\n📚 Go deeper with the Trauma Anesthesia Pocket Guide at www.anesthesiastudyco.com 🔗 link in bio\n\nTeaching reference — not a medical directive.\n\n#Anesthesia #Transfusion #TACO #TRALI #TraumaAnesthesia #BloodBank #CAA #CRNA #SRNA #AnesthesiaStudyCo"
+ },
+ {
+  "date": "2026-12-22",
+  "format": "carousel",
+  "slides": [
+   {"kind": "cover", "tag": "Myth vs. Fact", "title": "Which of these did you believe?", "sub": "4 myths students still repeat. Swipe to check yourself."},
+   {"kind": "myth", "header": "Myth #1", "myth": "Egg allergy means no propofol.", "fact": "Current guidance says egg allergy isn't a reason to avoid propofol. Egg allergy is usually to egg-white proteins, and propofol's lecithin comes from the yolk.", "pearl": "Follow your institution's allergy policy."},
+   {"kind": "myth", "header": "Myth #2", "myth": "A central line is always the fastest way to give volume.", "fact": "Flow depends on radius and length. A short, wide peripheral IV can beat a long, narrow central line lumen."},
+   {"kind": "myth", "header": "Myth #3", "myth": "Etomidate is \"stable,\" so it has no downside.", "fact": "Even one dose briefly suppresses adrenal steroid production. It's often chosen for stable hemodynamics, but it isn't free."},
+   {"kind": "myth", "header": "Myth #4", "myth": "An all-nighter before the exam helps you remember more.", "fact": "Sleep is when memories get locked in. Losing it hurts recall. Space your review out instead."},
+   {"kind": "cta", "title": "Which one did you believe?", "body": "Comment the number. Find study tools at www.anesthesiastudyco.com", "button": "SAVE FOR BOARDS"}
+  ],
+  "caption": "Be honest: which of these did you believe? 👀\n\nSwipe through 4 myths I still hear from students: propofol and egg allergy, why a central line isn't always the fastest line, the catch with etomidate, and the all-nighter.\n\nWhich one did you believe? Comment below 👇 and save this for boards.\n\n📚 Go deeper with Visual Anesthesia Medication Study Cards at www.anesthesiastudyco.com 🔗 link in bio\n\nTeaching reference — not a medical directive.\n\n#Anesthesia #AnesthesiaStudent #MythVsFact #Propofol #Etomidate #Pharmacology #StudyTips #CAA #CRNA #SRNA #AnesthesiaStudyCo"
+ },
+ {
+  "date": "2026-12-23",
+  "format": "reel",
+  "vitals": [
+   {"label": "SpO2", "value": "89%", "alarm": true},
+   {"label": "ETCO2", "value": "38"},
+   {"label": "PIP", "value": "34", "alarm": true}
+  ],
+  "scene": "Just intubated. Good CO2 trace. Tube at 26 cm at the teeth. Breath sounds on the right only.",
+  "question": "Most likely problem?",
+  "options": ["Esophageal tube", "Right mainstem tube", "Bronchospasm", "Pneumothorax"],
+  "answer": "B. Right mainstem tube",
+  "why": "A steady CO2 trace means the tube is in the airway. Right after intubation, a deep tube plus right-only breath sounds points to the right mainstem. That bronchus is shorter, wider and more vertical. Pull back slowly while you listen, recheck the depth and confirm both sides. Use a bronchoscope if you have one.",
+  "pearl": "The tube follows the chin. Flex the neck and it goes deeper.",
+  "cta": "COMMENT YOUR PICK",
+  "caption": "Fresh tube, nice CO2 trace, 26 cm at the teeth, breath sounds on the right only. SpO2 89%. What happened? 🫁\n\nComment your pick before the answer 👇\n\nCO2 tells you the tube is in the airway. It doesn't tell you how deep. The right mainstem bronchus is shorter, wider and more vertical, so a deep tube likes to go right.\n\nPull back slowly while you listen, recheck the number at the teeth and confirm breath sounds on both sides. A bronchoscope settles it.\n\nAnd remember: the tube follows the chin. Flex the neck and it goes deeper.\n\n📌 Save this for your airway rotation.\n\n📚 Go deeper with Anesthesia & Critical Care: Quick Charts at www.anesthesiastudyco.com 🔗 link in bio\n\nTeaching reference — not a medical directive.\n\n#Anesthesia #AirwayManagement #Intubation #MainstemIntubation #CAA #CRNA #SRNA #QuickCase #AnesthesiaStudyCo"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "reel",
+  "vitals": [
+   {"label": "BP", "value": "70/40", "alarm": true},
+   {"label": "HR", "value": "72"},
+   {"label": "SpO2", "value": "99%"}
+  ],
+  "scene": "Took lisinopril this morning. Two doses of phenylephrine after induction and the BP barely moves.",
+  "question": "What helps most now?",
+  "options": ["Keep pushing phenylephrine", "Consider vasopressin", "Start nitroglycerin", "Deepen the anesthetic"],
+  "answer": "B. Consider vasopressin",
+  "why": "ACE inhibitors and ARBs blunt the renin-angiotensin system, so these patients lean on vasopressin to hold their BP. Under anesthesia, regular pressors may not be enough. Vasopressin works on V1 receptors, not adrenergic ones. Lighten the anesthetic if you can, give fluid if they need it, and rule out other causes.",
+  "pearl": "Many centers hold ACE inhibitors and ARBs the morning of surgery. Know your policy.",
+  "cta": "COMMENT YOUR PICK",
+  "caption": "Lisinopril this morning. BP 70/40 after induction, and two doses of phenylephrine barely touch it. What now? 💉\n\nComment your pick before the answer 👇\n\nACE inhibitors and ARBs blunt the renin-angiotensin system. That leaves vasopressin doing more of the work to hold the BP, and under anesthesia the usual pressors may not be enough.\n\nVasopressin acts on V1 receptors, so it works even when adrenergic drugs fall flat. Lighten the anesthetic if you can, give fluid if they need it, and look for other causes.\n\n📌 Save this for your next induction.\n\n📚 Go deeper with Visual Anesthesia Medication Study Cards at www.anesthesiastudyco.com 🔗 link in bio\n\nTeaching reference — not a medical directive.\n\n#Anesthesia #Vasopressin #Hypotension #ACEInhibitors #Pharmacology #CAA #CRNA #SRNA #QuickCase #AnesthesiaStudyCo"
+ },
+ {
+  "date": "2026-12-25",
+  "format": "carousel",
+  "slides": [
+   {"kind": "cover", "tag": "Vent basics", "title": "Volume or pressure control?", "sub": "What each mode guarantees, and the number to watch. Swipe."},
+   {"header": "Volume control", "bullets": ["You set the tidal volume", "The pressure is what changes", "Watch the peak pressure", "A rising peak means stiffer lungs or a blockage"]},
+   {"header": "Pressure control", "bullets": ["You set the inspiratory pressure", "The tidal volume is what changes", "Watch the exhaled volume", "A falling volume means stiffer lungs or a blockage"]},
+   {"header": "The hybrid modes", "body": "PRVC and PCV-VG give pressure-shaped breaths, but adjust the pressure breath by breath to reach a target volume.", "pearl": "If the lungs get stiff, the pressure climbs. Set your pressure limit."},
+   {"header": "Something changed?", "bullets": ["100% O2 first", "Hand-bag to feel the lungs", "Check from the tube to the patient", "Then fix the cause"]},
+   {"kind": "cta", "title": "Know what your mode guarantees.", "body": "More study tools at www.anesthesiastudyco.com", "button": "SAVE FOR YOUR VENT CHECK"}
+  ],
+  "caption": "Volume control or pressure control: do you know which number each one guarantees? 🫁\n\nSwipe. In volume control you set the volume, so watch the pressure. In pressure control you set the pressure, so watch the volume. Hybrid modes like PRVC and PCV-VG shape the breath like pressure control but chase a target volume.\n\nWhen anything changes: 100% O2, hand-bag, and check from the tube to the patient.\n\n📌 Save this for your next vent check, and send it to the classmate who still mixes them up.\n\n📚 Go deeper with Anesthesia & Critical Care: Quick Charts at www.anesthesiastudyco.com 🔗 link in bio\n\nTeaching reference — not a medical directive.\n\n#Anesthesia #MechanicalVentilation #VentilatorModes #PressureControl #VolumeControl #RespiratoryTherapy #CAA #CRNA #SRNA #AnesthesiaStudyCo"
+ }
+]
