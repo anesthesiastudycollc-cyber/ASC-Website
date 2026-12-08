@@ -172,7 +172,7 @@ The targets are goals, not forecasts. Update them after 2 weeks of real numbers.
 
 ## 9. Next 7 days for Andrea (in order)
 
-1. Say **yes** (or give edits) to the 8 New Semester Reset reels, and I'll queue them in Metricool.
+1. ~~Approve the 8 New Semester Reset reels~~ Done: queued Dec 8 for IG + TikTok at 10:00 (Dec 26 - Jan 3).
 2. Fix the 3-posts-a-day Instagram days (Dec 16, 18, 23): keep 2 on each.
 3. Pick the free mind map for the email signup, and add the form to the website.
 4. Clean up link in bio to the 4 buttons above.
