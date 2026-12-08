@@ -86,3 +86,11 @@ Media: https://cdn.jsdelivr.net/gh/anesthesiastudycollc-cyber/ASC-Website@<hash>
 | 2026-12-03 | 20:30 | case | Bradycardia on laparoscopic insufflation |
 | 2026-12-04 | 12:30 | carousel | 5 capnogram shapes (carousel) |
 | 2026-12-04 | 20:30 | brand | Spotlight: Mind maps |
+| 2026-12-26 | 10:00 | brand | Semester Reset: mind maps, one topic one page (IG+TikTok) |
+| 2026-12-27 | 10:00 | brand | Semester Reset: Pharmacology Coloring Book (IG+TikTok) |
+| 2026-12-28 | 10:00 | brand | Semester Reset: $5 single-topic guides (IG+TikTok) |
+| 2026-12-29 | 10:00 | brand | Semester Reset: Student Success Planner (IG+TikTok) |
+| 2026-12-31 | 10:00 | brand | Semester Reset: 2027 study kit roundup (IG+TikTok) |
+| 2027-01-01 | 10:00 | brand | Semester Reset: Vital Signs for the Mind diary (IG+TikTok) |
+| 2027-01-02 | 10:00 | brand | Semester Reset: mind map bundles by system (IG+TikTok) |
+| 2027-01-03 | 10:00 | brand | Semester Reset: beginner clinicals guide (IG+TikTok) |
