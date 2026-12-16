@@ -724,7 +724,12 @@ def carousel(p, out):
     import gen
     n = len(p["slides"])
     for i, s in enumerate(p["slides"], 1):
-        gen.slide(s, i, n).convert("RGB").save(os.path.join(out, f"slide{i}.jpg"), quality=92)
+        img = gen.slide(s, i, n).convert("RGBA")
+        logo = os.path.join(HERE, "brand", "logo.png")
+        if os.path.exists(logo):
+            lg = Image.open(logo).convert("RGBA"); lg.thumbnail((68, 68))
+            img.alpha_composite(lg, (60, 92))
+        img.convert("RGB").save(os.path.join(out, f"slide{i}.jpg"), quality=92)
     return n
 
 

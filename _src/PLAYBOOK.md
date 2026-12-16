@@ -65,3 +65,4 @@ gen.py supports slide kind "myth" (myth, fact, optional header/pearl).
 - Nov 27: pulse ox = ventilation; sugammadex reverses any blocker; higher MAC = stronger agent; any BP cuff size works. (Also avoid SpO2-100% myths until mid-Feb: Dec 14 "when the pulse ox lies" carousel.)
 - Dec 18: normal ETCO2 = normal PaCO2; atropine and glycopyrrolate interchangeable; more local anesthetic in infected tissue; rereading/highlighting is best study method.
 - Dec 22: egg allergy means no propofol; central line is always fastest for volume; etomidate has no downside; all-nighters help memory.
+- Dec 20 (TikTok): no LR in kidney patients; low-dose dopamine protects kidneys; normal BP means minor bleeding; Mallampati I means easy airway.

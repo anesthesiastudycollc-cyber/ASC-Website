@@ -1,0 +1,271 @@
+[
+ {
+  "date": "2026-12-20",
+  "format": "carousel",
+  "slot": "10:00",
+  "topic": "Myth vs Fact: LR in kidney patients, renal-dose dopamine, normal BP while bleeding, Mallampati I (carousel)",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Myth vs fact",
+    "title": "4 myths students still believe",
+    "sub": "Fluids, kidneys, bleeding and airways. How many got you?"
+   },
+   {
+    "kind": "myth",
+    "header": "Myth 1: Fluids",
+    "myth": "Never give LR to a kidney patient. It has potassium in it.",
+    "fact": "LR has only 4 mEq/L. A lot of normal saline causes acidosis, and that can push potassium higher."
+   },
+   {
+    "kind": "myth",
+    "header": "Myth 2: Kidneys",
+    "myth": "Low-dose dopamine protects the kidneys.",
+    "fact": "Trials didn't show it. Urine output may go up, but it doesn't prevent kidney injury."
+   },
+   {
+    "kind": "myth",
+    "header": "Myth 3: Bleeding",
+    "myth": "BP is normal, so the blood loss is minor.",
+    "fact": "A healthy adult can lose up to about 30% of blood volume before BP falls. Heart rate and pulse pressure often change first."
+   },
+   {
+    "kind": "myth",
+    "header": "Myth 4: Airway",
+    "myth": "Mallampati I means an easy airway.",
+    "fact": "One test misses a lot. Check mouth opening, neck movement, thyromental distance and past airway history too."
+   },
+   {
+    "kind": "cta",
+    "title": "Which one got you?",
+    "body": "Comment the number. Then send this to your study group.",
+    "button": "SAVE THIS FOR BOARDS"
+   }
+  ],
+  "caption": "Be honest: how many of these 4 myths did you believe? 👀\nLR in kidney patients, low-dose dopamine, a \"normal\" BP while bleeding, and the Mallampati I airway.\nComment the number of the one that got you 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #anesthesiastudent #mythvsfact #crna #srna #caa"
+ },
+ {
+  "date": "2026-12-21",
+  "format": "case",
+  "slot": "10:00",
+  "topic": "Anaphylaxis after the antibiotic: epinephrine first",
+  "series": "OR alert",
+  "vitals": [
+   {
+    "label": "BP",
+    "value": "62/34",
+    "alarm": true
+   },
+   {
+    "label": "HR",
+    "value": "128",
+    "alarm": true
+   },
+   {
+    "label": "SpO2",
+    "value": "90%",
+    "alarm": true
+   },
+   {
+    "label": "PEAK",
+    "value": "38",
+    "alarm": true
+   }
+  ],
+  "scene": "Three minutes after the antibiotic, BP crashes. You hear wheezing. No rash that you can see.",
+  "question": "First drug?",
+  "options": [
+   "Phenylephrine",
+   "Diphenhydramine",
+   "Epinephrine",
+   "Albuterol only"
+  ],
+  "correct": "C",
+  "why": "Epinephrine treats the whole problem. It raises BP, opens the airways and slows the reaction. Stop the trigger, give 100% O2 and fluids, and call for help. Antihistamines and steroids come later.",
+  "pearl": "No rash doesn't rule it out. Look under the drapes.",
+  "cta": "Comment your pick",
+  "caption": "Antibiotic goes in. Three minutes later: BP 62/34 and wheezing. First drug? 🚨\nOne drug treats both the pressure and the airways.\nAnd no rash doesn't mean no anaphylaxis.\nComment A, B, C or D before the reveal 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #anaphylaxis #anesthesiastudent #crna #srna #caa"
+ },
+ {
+  "date": "2026-12-22",
+  "format": "case",
+  "slot": "10:00",
+  "topic": "Neck hematoma after thyroidectomy: open the wound",
+  "series": "PACU call",
+  "vitals": [
+   {
+    "label": "SpO2",
+    "value": "92%",
+    "alarm": true
+   },
+   {
+    "label": "RR",
+    "value": "30",
+    "alarm": true
+   },
+   {
+    "label": "HR",
+    "value": "114"
+   },
+   {
+    "label": "BP",
+    "value": "158/92"
+   }
+  ],
+  "scene": "Two hours after a thyroidectomy. The neck is tight and swollen, and now there's stridor.",
+  "question": "What can't wait?",
+  "options": [
+   "A neck CT",
+   "Opening the wound",
+   "A sedative for anxiety",
+   "Another hour of watching"
+  ],
+  "correct": "B",
+  "why": "The hematoma is swelling the airway shut. Call surgery and airway help, sit them up and give O2. If the airway is threatened, open the wound at the bedside. Plan early intubation.",
+  "pearl": "Stridor after neck surgery: don't send them to the scanner.",
+  "cta": "Comment your pick",
+  "caption": "Tight neck and stridor 2 hours after a thyroidectomy. What can't wait? 🚨\nA neck hematoma can close the airway fast.\nKnow who opens the wound, and where the kit is, before you need it.\nComment your pick 👇 Save this for PACU\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #airway #pacu #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2026-12-23",
+  "format": "carousel",
+  "slot": "10:00",
+  "topic": "5 questions your preceptor asks before induction (carousel)",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Clinical day",
+    "title": "5 questions your preceptor will ask before induction",
+    "sub": "Have an answer ready before you walk in."
+   },
+   {
+    "header": "Question 1",
+    "big": "\"What worries you about this patient?\"",
+    "body": "Pick one or two real things. \"Bad aortic valve, so I want to protect the BP\" beats reading the whole chart."
+   },
+   {
+    "header": "Question 2",
+    "big": "\"What's your airway plan?\"",
+    "body": "Give plan A, plan B and plan C. Say out loud when you'd move on and call for help."
+   },
+   {
+    "header": "Question 3",
+    "big": "\"Why that induction drug?\"",
+    "body": "Tie it to this patient. What will it do to the heart, the BP and the airway?"
+   },
+   {
+    "header": "Question 4",
+    "big": "\"What will the BP do?\"",
+    "body": "Say what you expect, and have your pressor drawn up and labeled."
+   },
+   {
+    "header": "Question 5",
+    "big": "\"Is your suction on?\"",
+    "body": "Check it by hand. Put it where you can grab it without looking."
+   },
+   {
+    "kind": "cta",
+    "title": "Which one always gets you?",
+    "body": "Comment the number. Practice all five out loud tonight.",
+    "button": "SAVE FOR TOMORROW'S CASE"
+   }
+  ],
+  "caption": "Your preceptor is about to ask you 5 questions. Got answers? 😅\nWorries, airway plan, drug choice, BP, suction.\nYou don't need a perfect answer. You need a reason.\nComment the number that always gets you 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #anesthesiastudent #clinicals #crna #srna #caa"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "case",
+  "slot": "10:00",
+  "topic": "High spinal in the OB suite",
+  "series": "OB case",
+  "vitals": [
+   {
+    "label": "BP",
+    "value": "64/36",
+    "alarm": true
+   },
+   {
+    "label": "HR",
+    "value": "46",
+    "alarm": true
+   },
+   {
+    "label": "SpO2",
+    "value": "92%",
+    "alarm": true
+   },
+   {
+    "label": "RR",
+    "value": "8",
+    "alarm": true
+   }
+  ],
+  "scene": "Five minutes after a spinal for a C-section. Her hands tingle, and she can only whisper.",
+  "question": "What happened?",
+  "options": [
+   "Panic attack",
+   "High spinal",
+   "Aspiration",
+   "Low blood sugar"
+  ],
+  "correct": "B",
+  "why": "The block climbed too high. It weakens the breathing muscles and can block the nerves that speed up the heart. Help her breathe, tilt the uterus left, treat the BP, and intubate if she tires.",
+  "pearl": "Tingling hands and a whisper after a spinal: check the level now.",
+  "cta": "Comment your pick",
+  "caption": "Five minutes after the spinal, she can only whisper. What happened? 🤰\nTingling hands mean the block is already up in the neck levels.\nSupport her breathing early and treat the BP and heart rate fast.\nComment your pick 👇 Save this for OB\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #obanesthesia #spinal #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2026-12-25",
+  "format": "carousel",
+  "slot": "10:00",
+  "topic": "4 opioids compared: fentanyl, remifentanil, hydromorphone, morphine (carousel)",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Pharm face-off",
+    "title": "4 opioids. Which one, and why?",
+    "sub": "Fentanyl, remifentanil, hydromorphone, morphine."
+   },
+   {
+    "header": "Fentanyl",
+    "bullets": [
+     "Fast on, and short after one dose",
+     "It wears off because it moves out of the brain, not because it's gone",
+     "Repeat doses and long drips build up"
+    ]
+   },
+   {
+    "header": "Remifentanil",
+    "bullets": [
+     "Enzymes in blood and tissue break it down",
+     "Gone in minutes, even after a long drip",
+     "Watch for a slow heart rate"
+    ],
+    "pearl": "Nothing is left at wake-up. Plan the next pain drug early."
+   },
+   {
+    "header": "Hydromorphone",
+    "bullets": [
+     "Slower on, lasts longer",
+     "A common choice for pain after surgery",
+     "Wait for the peak before you give more"
+    ]
+   },
+   {
+    "header": "Morphine",
+    "bullets": [
+     "Slow to reach the brain",
+     "Releases histamine: itching, low BP",
+     "An active metabolite builds up in kidney failure"
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Same job. Different exit.",
+    "body": "Ask how each drug leaves the body. That tells you when to use it.",
+    "button": "SAVE FOR PHARM"
+   }
+  ],
+  "caption": "Fentanyl, remi, hydromorphone or morphine: could you defend your pick? 💉\nAll four can stop breathing. How they wear off is what changes your plan.\nChoice and dose depend on the patient, so follow your preceptor.\nSave this for your pharm exam 📌\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #pharmacology #opioids #anesthesiastudent #crna #srna"
+ }
+]

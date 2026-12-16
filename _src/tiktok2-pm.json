@@ -1,0 +1,276 @@
+[
+ {
+  "date": "2026-12-20",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "Spotlight: Badge cards ($2 quick-reference cards) (carousel)",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "What ASC offers",
+    "title": "The $2 card for your next clinical day",
+    "sub": "Badge cards: one topic, one quick reference."
+   },
+   {
+    "header": "Pick your topic",
+    "bullets": [
+     "Airway assessment",
+     "Anesthesia machine",
+     "Anaphylaxis",
+     "ACLS for the OR",
+     "ABG interpretation"
+    ]
+   },
+   {
+    "header": "Who they're for",
+    "body": "AA and SRNA students, trainees and new grads who want one topic at a glance, not a full chapter."
+   },
+   {
+    "header": "On a clinical day",
+    "bullets": [
+     "Night before: pick the card that fits your case",
+     "Between cases: check one thing fast",
+     "On the way home: quiz yourself on it"
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "$2 each. 130+ topics.",
+    "body": "Browse the badge cards at www.anesthesiastudyco.com",
+    "button": "FIND YOUR TOPIC"
+   }
+  ],
+  "caption": "What would you put on a $2 card for your next clinical day? 🪪\nOur badge cards cover one topic each: airway, machine, anaphylaxis, ABGs and more.\nMore than 130 topics for students and new grads.\nComment the topic you'd grab first 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #anesthesiastudent #clinicals #crna #srna #anesthesiastudyco"
+ },
+ {
+  "date": "2026-12-21",
+  "format": "case",
+  "slot": "18:00",
+  "topic": "Tension pneumothorax after a subclavian line",
+  "series": "Act or scan?",
+  "vitals": [
+   {
+    "label": "BP",
+    "value": "68/40",
+    "alarm": true
+   },
+   {
+    "label": "HR",
+    "value": "132",
+    "alarm": true
+   },
+   {
+    "label": "SpO2",
+    "value": "84%",
+    "alarm": true
+   },
+   {
+    "label": "PEAK",
+    "value": "46",
+    "alarm": true
+   }
+  ],
+  "scene": "On the vent, ten minutes after a right subclavian line. No breath sounds on the right.",
+  "question": "First move?",
+  "options": [
+   "Get a chest X-ray",
+   "Add more PEEP",
+   "Decompress the chest",
+   "Push more phenylephrine"
+  ],
+  "correct": "C",
+  "why": "Trapped air is crushing the lung and blocking blood flow back to the heart. Don't wait for a film when they're crashing. Decompress, then place a chest tube. Give 100% O2. Nitrous off.",
+  "pearl": "Low BP, high pressures, one silent side: decompress first.",
+  "cta": "Comment your pick",
+  "caption": "Fresh subclavian line, BP 68/40, no breath sounds on the right. X-ray first? 🫁\nWhen they're crashing, this one is a bedside call.\nNitrous and extra PEEP both make it worse.\nComment A, B, C or D 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #pneumothorax #centralline #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2026-12-22",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "Spotlight: Board review loop with mind maps, study guides and med cards (carousel)",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "What ASC offers",
+    "title": "Boards coming? Try this 4-step loop",
+    "sub": "One topic a day. No highlighter needed."
+   },
+   {
+    "header": "1. See it",
+    "body": "Start with a one-page mind map. Look at how the pieces connect before you memorize anything."
+   },
+   {
+    "header": "2. Hide it",
+    "body": "Flip the page over. Redraw the map from memory. The blanks are your study list."
+   },
+   {
+    "header": "3. Fix it",
+    "body": "Use a single-topic study guide to fill only those blanks. Skip what you already know."
+   },
+   {
+    "header": "4. Drill it",
+    "body": "Finish with a few drug cards. Our set has 68, with the traps board questions like to use."
+   },
+   {
+    "kind": "cta",
+    "title": "Build your loop",
+    "body": "Mind maps and study guides are $5 each at www.anesthesiastudyco.com",
+    "button": "PICK ONE TOPIC"
+   }
+  ],
+  "caption": "Boards coming and you're still rereading chapters? Try this loop. 🧠\nSee it, hide it, fix it, drill it. One topic a day.\nOur mind maps, study guides and drug cards are made for each step.\nSave this and comment the topic you're starting with 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #boardreview #anesthesiastudent #crna #srna #anesthesiastudyco"
+ },
+ {
+  "date": "2026-12-23",
+  "format": "case",
+  "slot": "18:00",
+  "topic": "Negative pressure pulmonary edema after laryngospasm",
+  "series": "What went wrong?",
+  "vitals": [
+   {
+    "label": "SpO2",
+    "value": "85%",
+    "alarm": true
+   },
+   {
+    "label": "RR",
+    "value": "32",
+    "alarm": true
+   },
+   {
+    "label": "HR",
+    "value": "112"
+   },
+   {
+    "label": "BP",
+    "value": "142/80"
+   }
+  ],
+  "scene": "Healthy young athlete. Laryngospasm at extubation, now broken. Minutes later: pink, frothy sputum.",
+  "question": "Most likely cause?",
+  "options": [
+   "Aspiration pneumonia",
+   "Heart attack",
+   "Too much IV fluid",
+   "Negative pressure pulmonary edema"
+  ],
+  "correct": "D",
+  "why": "Breathing in hard against a closed airway drops the pressure in the chest and pulls fluid into the lungs. Give O2 and CPAP, and reintubate if they tire. Most clear in a day or two.",
+  "pearl": "After laryngospasm, keep watching. The edema can show up late.",
+  "cta": "Comment your pick",
+  "caption": "Laryngospasm is over. So why is there pink froth and an SpO2 of 85%? 🫧\nA strong patient pulling against a closed airway can flood their own lungs.\nOxygen and positive pressure come first.\nComment your pick 👇 Follow for more cases\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #laryngospasm #pacu #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "brand",
+  "slot": "18:00",
+  "product": "The Anesthesia Clinical Logbook, Vol 1",
+  "label": "SPOTLIGHT",
+  "chip": "Clinical logbook",
+  "hook": "How many peds cases do you still need?",
+  "kicker": "If you have to guess, it's time to start tracking.",
+  "points_title": "Log it once",
+  "points": [
+   "Every case: airway, ASA status, lines and blocks",
+   "A tally page for your case requirements",
+   "Space for your preceptor to sign"
+  ],
+  "mockup": {
+   "type": "logbook",
+   "title": "LOG BOOK",
+   "labels": [
+    "Date",
+    "ASA",
+    "Tube",
+    "Lines"
+   ]
+  },
+  "where": "$9.99 at www.anesthesiastudyco.com",
+  "outro": "Know your numbers before they ask.",
+  "tagline": "Log the case, never patient identifiers",
+  "caption": "How many peds cases do you still need? If you guessed, read this. 📒\nOur Clinical Logbook tracks cases, airways, lines, blocks and hours, with a tally page for requirements.\nFill it in the same day. Never write down patient identifiers.\nTag a classmate who's behind on logging 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #clinicals #anesthesiastudent #srna #caa #anesthesiastudyco"
+ },
+ {
+  "date": "2026-12-25",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "Spotlight: The website, match the tool to the problem (carousel)",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "What ASC offers",
+    "title": "What's slowing you down? Pick your fix",
+    "sub": "Four study problems. Four tools."
+   },
+   {
+    "header": "\"I can't see how it connects\"",
+    "big": "Mind maps",
+    "body": "One topic on one page. Good for visual learners. $5 each."
+   },
+   {
+    "header": "\"I need the whole topic\"",
+    "big": "Study guides",
+    "body": "One guide per topic, from acid-base to airway. $5 each."
+   },
+   {
+    "header": "\"I keep mixing up drugs\"",
+    "big": "Medication study cards",
+    "body": "68 visual cards in one set. $9.99."
+   },
+   {
+    "header": "\"I need it between cases\"",
+    "big": "Badge cards",
+    "body": "Quick reference, one topic each. $2."
+   },
+   {
+    "kind": "cta",
+    "title": "From classroom to OR",
+    "body": "Find your tool at www.anesthesiastudyco.com",
+    "button": "VISIT THE WEBSITE"
+   }
+  ],
+  "caption": "What's slowing you down in anesthesia school? Pick your fix. 🛠️\nMind maps, study guides, drug cards and badge cards each solve a different problem.\nWe make them for students, trainees and new grads.\nComment 1, 2, 3 or 4 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #anesthesiastudent #studytips #crna #srna #anesthesiastudyco"
+ },
+ {
+  "date": "2026-12-26",
+  "format": "case",
+  "slot": "18:00",
+  "topic": "Bone cement implantation syndrome during hip hemiarthroplasty",
+  "series": "Ortho case",
+  "vitals": [
+   {
+    "label": "BP",
+    "value": "66/38",
+    "alarm": true
+   },
+   {
+    "label": "ETCO2",
+    "value": "19",
+    "alarm": true
+   },
+   {
+    "label": "SpO2",
+    "value": "86%",
+    "alarm": true
+   },
+   {
+    "label": "HR",
+    "value": "108"
+   }
+  ],
+  "scene": "Cemented hip on an 84-year-old. Seconds after the cement goes in, everything drops.",
+  "question": "Most likely cause?",
+  "options": [
+   "Light anesthesia",
+   "Bone cement syndrome",
+   "Opioid effect",
+   "Cold operating room"
+  ],
+  "correct": "B",
+  "why": "Cementing can push fat, marrow and air into the veins. The right heart strains and output falls. Tell the surgeon, give 100% O2, support BP with pressors or inotropes, and call for help.",
+  "pearl": "Before the cement: talk to the surgeon, raise the O2, check the BP.",
+  "cta": "Comment your pick",
+  "caption": "The cement goes in and the ETCO2 falls to 19. What just happened? 🦴\nFat, marrow and air can hit the right heart in seconds.\nThat's why the team calls out \"cement\" before it goes in.\nComment your pick 👇 Save this for ortho\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #orthoanesthesia #bonecement #anesthesiastudent #crna #srna"
+ }
+]
