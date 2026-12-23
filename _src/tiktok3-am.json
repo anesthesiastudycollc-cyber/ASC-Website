@@ -1,0 +1,17 @@
+[
+ {
+  "date": "2026-12-30",
+  "format": "carousel",
+  "slot": "10:00",
+  "topic": "4 inhaled agents compared: sevo, des, iso, nitrous (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Pharm face-off", "title": "4 inhaled agents. Know the difference?", "sub": "What each one is good at, and when to skip it."},
+   {"header": "Sevoflurane", "bullets": ["Sweet smell, easy on the airway", "The usual pick for mask induction in kids", "Quick on, quick off"]},
+   {"header": "Desflurane", "bullets": ["Fastest wake-up of the volatiles", "Irritates the airway: cough, breath-holding", "Not for mask induction"]},
+   {"header": "Isoflurane", "bullets": ["Slowest of the three to wear off", "Pungent, so not for mask induction", "Stable and cheap for long cases"]},
+   {"header": "Nitrous oxide", "bullets": ["Weak on its own: MAC is about 104%", "Expands trapped air pockets", "Adds to nausea risk after surgery"], "pearl": "Pneumothorax or bowel obstruction? Leave the nitrous off."},
+   {"kind": "cta", "title": "Pick for the patient", "body": "Agent choice depends on the case, so follow your preceptor. More at www.anesthesiastudyco.com", "button": "SAVE FOR PHARM"}
+  ],
+  "caption": "Why do we mask kids down with sevo and never with des? 🌬️\nDes wakes people up fast but irritates the airway. Nitrous expands trapped air.\nSave this for your pharm exam 📌\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #pharmacology #inhaledanesthetics #anesthesiastudent #crna #srna"
+ }
+]

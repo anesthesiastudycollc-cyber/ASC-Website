@@ -72,6 +72,7 @@ Media: https://cdn.jsdelivr.net/gh/anesthesiastudycollc-cyber/ASC-Website@<hash>
 | Nov 26-Dec 1 | not logged | n/a | 38 total on Dec 1 | n/a | No autopilot entry for this week. |
 | Dec 2-8 | 4,862 | not reported | +18 (56 total) | 0 | 18 posts, 104 likes. |
 | Dec 9-15 | 5,032 | not reported | +28 (84 total) | 9 | 16 posts, 141 likes. Views are lifetime views of posts published that week. Best views: MAC 739, "80+ videos" 537, CADET 525. TEG video: 6 of 9 shares. Since Dec 2 education carousels average about 410 views, case reels about 210, spotlights about 190. Saves and watch time are not returned by Metricool. |
+| Dec 16-22 | 3,370 (Dec 9-15 now 5,306) | not returned | +13 (97 total) | 2 | 15 posts, 57 likes, 0 comments. Best: Andrea's own phenylephrine video 645, NPO 2-4-6-8 carousel 442, Myth vs Fact 328, interscalene carousel 305, gift-guide 301. New Quick Case reels (Dec 21-22) only 110-144 views; spotlight carousels/reels ~130-140. Photo carousels still beat autopilot reels about 2:1, so week 3 leans carousel (5 carousels, 3 reels). |
 
 ## Topic log (no repeats within 8 weeks)
 | Date | Slot | Format | Topic / angle |
@@ -138,3 +139,11 @@ Media: https://cdn.jsdelivr.net/gh/anesthesiastudycollc-cyber/ASC-Website@<hash>
 | 2027-01-01 | 10:00 | brand | Semester Reset: Vital Signs for the Mind diary (IG+TikTok) |
 | 2027-01-02 | 10:00 | brand | Semester Reset: mind map bundles by system (IG+TikTok) |
 | 2027-01-03 | 10:00 | brand | Semester Reset: beginner clinicals guide (IG+TikTok) |
+| 2026-12-27 | 18:00 | case | Malignant hyperthermia: rising ETCO2 despite more ventilation |
+| 2026-12-28 | 18:00 | carousel | Read an ABG in 4 steps (carousel) |
+| 2026-12-29 | 18:00 | case | Oculocardiac reflex during strabismus surgery |
+| 2026-12-30 | 10:00 | carousel | 4 inhaled agents compared: sevo, des, iso, nitrous (carousel) |
+| 2026-12-30 | 18:00 | carousel | Spotlight: Who ASC is and what it makes (carousel) |
+| 2026-12-31 | 18:00 | case | No CO2 waveform after intubation: esophageal until proven otherwise |
+| 2027-01-01 | 18:00 | carousel | MS MAIDS: room setup before every case (carousel) |
+| 2027-01-02 | 18:00 | carousel | Desaturation in the intubated patient: bag first, then DOPES (carousel) |

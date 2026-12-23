@@ -1,0 +1,125 @@
+[
+ {
+  "date": "2026-12-27",
+  "format": "case",
+  "slot": "18:00",
+  "topic": "Malignant hyperthermia: rising ETCO2 despite more ventilation",
+  "series": "Act fast",
+  "vitals": [
+   {"label": "ETCO2", "value": "68", "alarm": true},
+   {"label": "HR", "value": "128", "alarm": true},
+   {"label": "TEMP", "value": "38.4", "alarm": true},
+   {"label": "BP", "value": "150/88"}
+  ],
+  "scene": "Sevo running, succinylcholine at induction. You doubled the ventilation, but ETCO2 keeps climbing. The jaw is rigid.",
+  "question": "First move?",
+  "options": ["Turn up the sevo", "Give more fentanyl", "Stop sevo, get dantrolene", "Wait for a fever"],
+  "correct": "C",
+  "why": "Rising ETCO2 despite more ventilation, fast heart rate and rigidity point to malignant hyperthermia. Stop volatile agents and succinylcholine, call for help and dantrolene, and ventilate with 100% O2 at high flows. Fever often comes late.",
+  "pearl": "Don't wait for the fever. Rising ETCO2 comes first.",
+  "cta": "Comment your pick",
+  "caption": "ETCO2 keeps climbing even after you double the ventilation. What's going on? 🔥\nFast heart rate, stiff jaw, sevo running. The fever often shows up late.\nComment A, B, C or D 👇 Save this for your MH drill\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #malignanthyperthermia #anesthesiastudent #crna #srna #caa"
+ },
+ {
+  "date": "2026-12-28",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "Read an ABG in 4 steps (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Save for clinicals", "title": "Read any ABG in 4 steps", "sub": "pH, cause, compensation, then one to try."},
+   {"header": "1. Look at the pH", "bullets": ["Under 7.35: acidemia", "Over 7.45: alkalemia", "A normal pH can still hide a mixed problem"]},
+   {"header": "2. Find the cause", "bullets": ["PaCO2 (35-45): high CO2 lowers the pH. Respiratory.", "HCO3 (22-26): low bicarb lowers the pH. Metabolic.", "The one that matches the pH is the main problem"]},
+   {"header": "3. Is the body compensating?", "body": "The other system moves the same direction to pull the pH back toward normal. It rarely gets all the way there.", "pearl": "Metabolic acidosis? Check the anion gap next."},
+   {"header": "4. Try one", "big": "pH 7.28 · CO2 30 · HCO3 14", "body": "Low pH and low bicarb: metabolic acidosis. CO2 is low too, so the lungs are compensating."},
+   {"kind": "cta", "title": "One ABG a day", "body": "Practice beats rereading. More study tools at www.anesthesiastudyco.com", "button": "SAVE FOR CLINICALS"}
+  ],
+  "caption": "pH 7.28, CO2 30, HCO3 14. Can you name it in 10 seconds? 🩸\nLook at the pH, find the cause, then check compensation.\nComment your answer, then swipe to check 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #abg #acidbase #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2026-12-29",
+  "format": "case",
+  "slot": "18:00",
+  "topic": "Oculocardiac reflex during strabismus surgery",
+  "series": "Peds case",
+  "vitals": [
+   {"label": "HR", "value": "48", "alarm": true},
+   {"label": "BP", "value": "84/46", "alarm": true},
+   {"label": "SpO2", "value": "99%"},
+   {"label": "ETCO2", "value": "38"}
+  ],
+  "scene": "Child having strabismus surgery. The surgeon pulls on an eye muscle. Heart rate drops from 110 to 48.",
+  "question": "First move?",
+  "options": ["Give a fluid bolus", "Ask them to stop pulling", "Turn the sevo up fast", "Start chest compressions"],
+  "correct": "B",
+  "why": "Pulling on the eye triggers a vagal reflex: the oculocardiac reflex. Stop the stimulus first, and the heart rate usually recovers. If it doesn't, or keeps coming back, give an anticholinergic. Check depth and ventilation too.",
+  "pearl": "Eye case, sudden brady: ask them to stop pulling first.",
+  "cta": "Comment your pick",
+  "caption": "The surgeon tugs an eye muscle and the HR falls from 110 to 48. What first? 👁️\nIt's a vagal reflex, and the fix usually starts with one word to the surgeon.\nComment A, B, C or D 👇 Follow for more cases\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #pedsanesthesia #anesthesiastudent #crna #srna #caa"
+ },
+ {
+  "date": "2026-12-30",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "Spotlight: Who ASC is and what it makes (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "What ASC offers", "title": "Who we are, and what we make", "sub": "Tools that help you go from classroom to OR."},
+   {"header": "Who we are", "body": "Anesthesia Study Co. makes study and clinical tools for AA and SRNA students, trainees and new grads. They're built by anesthesia clinicians who still teach."},
+   {"header": "What we make", "bullets": ["Clinical logbooks and case trackers", "Mind maps and $5 study guides", "Medication study cards and badge cards", "Coloring study books and a planner"]},
+   {"header": "How it helps on a clinical day", "bullets": ["Stay organized before the case", "Track your cases and requirements", "Walk in knowing one topic cold"]},
+   {"header": "What's next", "body": "We're building an app too. It's coming soon, so follow along to hear about it first."},
+   {"kind": "cta", "title": "Find your next tool", "body": "Everything lives at www.anesthesiastudyco.com", "button": "VISIT THE WEBSITE"}
+  ],
+  "caption": "Who's behind this account? Here's what we make and why. 💙\nPractical tools for AA and SRNA students, trainees and new grads: logbooks, mind maps, study guides and more.\nFollow for daily cases, and comment the tool you wish existed 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #anesthesiastudent #caa #srna #crna #anesthesiastudyco"
+ },
+ {
+  "date": "2026-12-31",
+  "format": "case",
+  "slot": "18:00",
+  "topic": "No CO2 waveform after intubation: esophageal until proven otherwise",
+  "series": "Airway check",
+  "vitals": [
+   {"label": "ETCO2", "value": "0", "alarm": true},
+   {"label": "SpO2", "value": "98%"},
+   {"label": "HR", "value": "92"},
+   {"label": "BP", "value": "126/78"}
+  ],
+  "scene": "Tube just placed after a quick look. No CO2 waveform after several breaths. SpO2 still reads 98%.",
+  "question": "What now?",
+  "options": ["SpO2 is fine, carry on", "Listen to breath sounds only", "Order a chest X-ray", "Assume esophageal: tube out"],
+  "correct": "D",
+  "why": "No sustained CO2 waveform? Assume the tube is in the esophagus. SpO2 drops late, so a good number can fool you. Take it out, ventilate by mask with oxygen, then try again.",
+  "pearl": "No trace, wrong place. SpO2 won't warn you in time.",
+  "cta": "Comment your pick",
+  "caption": "Tube's in, SpO2 is 98%, but there's no CO2 waveform. Are you okay? 😬\nA good sat can hide a missed tube for minutes. No trace, wrong place.\nComment A, B, C or D 👇 Follow for more cases\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #airway #capnography #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2027-01-01",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "MS MAIDS: room setup before every case (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Starting clinicals?", "title": "Set up any OR with MS MAIDS", "sub": "7 letters to check before every case."},
+   {"header": "M S", "bullets": ["Machine: checked out and leak tested", "Suction: on, working, within reach of the head of the bed"]},
+   {"header": "M A", "bullets": ["Monitors: pulse ox, BP cuff, ECG, CO2, temp", "Airway: masks, blades, tubes, stylet, oral airways and a backup plan"]},
+   {"header": "I D S", "bullets": ["IV: line, fluids, extra catheters", "Drugs: drawn up and labeled, emergency drugs close", "Special: what this case needs, like a warmer or art line"]},
+   {"header": "Why it matters", "body": "When the airway goes bad, there's no time to look for suction. Set up the same way every time so nothing gets missed."},
+   {"kind": "cta", "title": "Make it a habit", "body": "Your department's checklist comes first. More tools at www.anesthesiastudyco.com", "button": "SAVE FOR DAY ONE"}
+  ],
+  "caption": "Starting clinicals? Check these 7 letters before every single case. 🩺\nMachine, suction, monitors, airway, IV, drugs, special equipment.\nFollow your department's checklist too. Save this for day one 📌\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #clinicals #anesthesiastudent #crna #srna #caa"
+ },
+ {
+  "date": "2027-01-02",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "Desaturation in the intubated patient: bag first, then DOPES (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Intubated + desatting", "title": "SpO2 dropping on the vent? Think DOPES", "sub": "A fast checklist for the intubated patient."},
+   {"header": "First: 100% O2 and bag by hand", "body": "Take the patient off the vent and squeeze the bag. You'll feel stiff lungs, a leak or a blocked tube. If bagging fixes it, suspect the equipment."},
+   {"header": "D and O", "bullets": ["Displaced tube: out of the trachea or too deep. Check CO2, depth, breath sounds.", "Obstruction: kink, secretions, biting, bronchospasm. Pass a suction catheter."]},
+   {"header": "P and E", "bullets": ["Pneumothorax: high pressures, one-sided breath sounds, low BP", "Equipment: vent, circuit, oxygen supply. That's why you bag by hand."]},
+   {"header": "S", "bullets": ["Stacked breaths: air trapping, or auto-PEEP", "A brief disconnect lets the trapped air out"], "pearl": "Bag first. Then work down the letters out loud."},
+   {"kind": "cta", "title": "Bag, then DOPES", "body": "Follow your preceptor and your crisis checklist. More at www.anesthesiastudyco.com", "button": "SAVE FOR THE OR"}
+  ],
+  "caption": "SpO2 falling on the vent. Do you know the 5 letters to check? 🫁\nGo to 100% oxygen and bag by hand first.\nThen: displaced tube, obstruction, pneumothorax, equipment, stacked breaths.\nSave this and follow for more cases 📌\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #airway #criticalcare #anesthesiastudent #crna #srna"
+ }
+]
