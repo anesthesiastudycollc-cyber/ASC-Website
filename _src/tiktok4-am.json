@@ -1,0 +1,107 @@
+[
+ {
+  "date": "2027-01-04",
+  "format": "carousel",
+  "slot": "10:00",
+  "topic": "Peds vs adult airway: 5 differences (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Peds airway", "title": "A kid's airway is not a small adult airway", "sub": "5 differences that change how you set up."},
+   {"header": "1. Big head, big tongue", "body": "A large back of the head flexes the neck when they lie flat. A small roll under the shoulders can line things up.", "pearl": "Check the ear-to-sternum line before you start."},
+   {"header": "2. Higher, floppier larynx", "body": "The larynx sits higher and the epiglottis is longer and floppier. Many people use a straight blade in infants to lift it."},
+   {"header": "3. Small airway, big swelling effect", "body": "A little swelling cuts the airway a lot in a small child. Choose the tube size with care and check for a leak or cuff pressure."},
+   {"header": "4. They desaturate fast", "bullets": ["Higher oxygen use per kilo", "Smaller oxygen reserve", "Less time between apnea and a falling SpO2"]},
+   {"header": "5. Short trachea", "body": "A tube can slip into one lung with a small head move. Listen on both sides after every position change."},
+   {"kind": "cta", "title": "Peds rotation soon?", "body": "Save this, then find more study tools at www.anesthesiastudyco.com", "button": "SAVE FOR PEDS"}
+  ],
+  "caption": "Kids aren't small adults. Their airway proves it. 👶\nBig head, higher larynx, short trachea, and less time before the SpO2 drops.\nSave this for peds, and comment the difference that surprised you 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #pedsanesthesia #airway #anesthesiastudent #srna #caa"
+ },
+ {
+  "date": "2027-01-05",
+  "format": "case",
+  "slot": "10:00",
+  "topic": "Rising ETCO2 and crepitus during laparoscopy: subcutaneous CO2",
+  "series": "Lap case",
+  "vitals": [
+   {"label": "ETCO2", "value": "58", "alarm": true},
+   {"label": "HR", "value": "104"},
+   {"label": "SpO2", "value": "97%"},
+   {"label": "PEAK", "value": "30"}
+  ],
+  "scene": "Long laparoscopic case. ETCO2 has crept from 38 to 58. You feel crackling under the skin of the chest and neck.",
+  "question": "Most likely cause?",
+  "options": ["Malignant hyperthermia", "CO2 under the skin", "Esophageal intubation", "A broken capnograph"],
+  "correct": "B",
+  "why": "Insufflated CO2 can track under the skin and be absorbed, so ETCO2 rises. Tell the surgeon, ask for lower pressure, and raise minute ventilation. Check for a pneumothorax if the airway pressure or SpO2 changes.",
+  "pearl": "Crackling skin plus rising ETCO2 in a lap case: think tracked CO2.",
+  "cta": "Comment your pick",
+  "caption": "Lap case, ETCO2 climbing to 58, and the skin crackles when you touch it. Why? 🫧\nThe gas the surgeon pumps in can end up where it shouldn't.\nComment A, B, C or D 👇 Save this for your lap cases\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #laparoscopy #capnography #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2027-01-06",
+  "format": "carousel",
+  "slot": "10:00",
+  "topic": "ASA physical status I-VI in one swipe (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Preop basics", "title": "ASA class in one swipe", "sub": "I to VI, plus the E. Your preceptor will ask."},
+   {"header": "ASA I and II", "bullets": ["I: healthy patient", "II: mild systemic disease, well controlled", "Example II: treated high BP, current smoker"]},
+   {"header": "ASA III", "body": "Severe systemic disease that limits the patient, but is not a constant threat to life.", "pearl": "Example: poorly controlled diabetes, BMI of 40 or more."},
+   {"header": "ASA IV", "body": "Severe systemic disease that is a constant threat to life.", "pearl": "Example: a recent heart attack or stroke, or ongoing heart ischemia."},
+   {"header": "ASA V and VI", "bullets": ["V: not expected to survive without the surgery", "VI: brain-dead organ donor"]},
+   {"header": "What the E means", "body": "Add E for an emergency, when a delay would raise the risk to life or a body part. ASA class describes health, not surgical risk."},
+   {"kind": "cta", "title": "Quiz yourself", "body": "Cover the slide and name the class. More tools at www.anesthesiastudyco.com", "button": "SAVE FOR PREOP"}
+  ],
+  "caption": "Treated high BP and a smoker. ASA II or III? 🩺\nASA class rates the patient's health, not the surgery. The E means emergency.\nComment your answer, then save this for preop 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #preop #asaclass #anesthesiastudent #srna #caa"
+ },
+ {
+  "date": "2027-01-07",
+  "format": "case",
+  "slot": "10:00",
+  "topic": "Post-dural puncture headache: positional headache after a spinal",
+  "series": "OB follow-up",
+  "vitals": [
+   {"label": "HR", "value": "78"},
+   {"label": "BP", "value": "118/72"},
+   {"label": "TEMP", "value": "36.9"},
+   {"label": "SpO2", "value": "99%"}
+  ],
+  "scene": "Day 2 after a spinal. Headache at the front and back of the head, worse sitting up and much better lying flat. No fever.",
+  "question": "Most likely cause?",
+  "options": ["Migraine", "Post-dural puncture headache", "Meningitis", "Caffeine withdrawal"],
+  "correct": "B",
+  "why": "A headache that gets worse upright and eases lying flat after a dural puncture is the classic pattern. Still check for red flags like fever, a stiff neck or new neuro signs, and involve your anesthesia team.",
+  "pearl": "Worse sitting up, better lying down: think dural puncture headache.",
+  "cta": "Comment your pick",
+  "caption": "Day 2 after her spinal: \"My head pounds when I sit up.\" What is it? 🤕\nThe position that makes it better is the biggest clue.\nComment A, B, C or D 👇 Follow for more cases\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #obanesthesia #spinal #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2027-01-08",
+  "format": "carousel",
+  "slot": "10:00",
+  "topic": "Oxygen pipeline failure: what to do (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Machine check", "title": "The wall oxygen just failed. Now what?", "sub": "Low O2 alarm mid-case. Know your moves."},
+   {"header": "How you'll know", "bullets": ["Low oxygen supply pressure alarm", "Pipeline gauge falls", "FiO2 may drop, or the flowmeter won't hold"]},
+   {"header": "1. Open the backup cylinder", "body": "Open the oxygen cylinder on the back of the machine all the way. Check its pressure gauge so you know how much you have."},
+   {"header": "2. Disconnect the wall hose", "body": "If the wall supply is bad or the wrong gas, disconnect the pipeline so the machine uses the cylinder.", "pearl": "Follow your department's pipeline failure checklist."},
+   {"header": "3. Save oxygen, call for help", "bullets": ["Hand-ventilate: many vents use O2 to drive", "Use the lowest safe fresh gas flow", "Call for help and more cylinders"]},
+   {"header": "Do this before every case", "body": "Check that a full backup O2 cylinder is on the machine, then close it."},
+   {"kind": "cta", "title": "Practice it now", "body": "Find the cylinder on your machine today. More tools at www.anesthesiastudyco.com", "button": "SAVE THIS CHECKLIST"}
+  ],
+  "caption": "Low oxygen supply alarm in the middle of your case. What's your first move? 🚨\nOpen the backup cylinder, disconnect the wall hose if needed, and call for help.\nSave this and tag the classmate you'd want next to you 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #anesthesiamachine #oxygen #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2027-01-09",
+  "format": "carousel",
+  "slot": "10:00",
+  "topic": "Beach chair: why BP at the arm isn't BP at the brain (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Positioning", "title": "Beach chair: the brain sits higher than the cuff", "sub": "Why the BP on the screen can fool you."},
+   {"header": "Height changes pressure", "body": "For every 10 cm the head sits above the cuff, pressure at the brain is roughly 7 to 8 mmHg lower."},
+   {"header": "Do the math", "big": "MAP 70 at the arm", "body": "If the brain is 20 cm higher, it may see a MAP closer to 55. That can be too low for some patients."},
+   {"header": "Protect the brain", "bullets": ["Know where the BP is measured", "Correct for height, or zero the art line at ear level", "Avoid long drops in BP after sitting up"]},
+   {"header": "Who's most at risk", "bullets": ["Long-standing high blood pressure", "Known carotid or brain blood vessel disease", "Long cases with low BP goals"]},
+   {"kind": "cta", "title": "Shoulder rotation?", "body": "Save this for your first beach chair case. More at www.anesthesiastudyco.com", "button": "SAVE FOR ORTHO"}
+  ],
+  "caption": "MAP 70 at the arm. What does the brain see in beach chair? 🧠\nEvery 10 cm of height above the cuff lowers the pressure by about 7 to 8 mmHg.\nComment your guess, then swipe to check 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #orthoanesthesia #beachchair #anesthesiastudent #crna #srna"
+ }
+]

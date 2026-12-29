@@ -1,0 +1,144 @@
+[
+ {
+  "date": "2027-01-03",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "Myth vs Fact: cricoid pressure, awareness, shivering, propofol and pain (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Myth vs fact", "title": "4 OR myths to drop this year", "sub": "Aspiration, awareness, shivering and propofol. How many got you?"},
+   {"kind": "myth", "header": "Myth 1: Aspiration", "myth": "Cricoid pressure always prevents aspiration.", "fact": "The evidence is mixed. It can make the view or mask ventilation harder. Ease off if it gets in the way, and follow your team."},
+   {"kind": "myth", "header": "Myth 2: Awareness", "myth": "Nobody can be aware under general anesthesia.", "fact": "It's rare, but real. Risk is higher with light anesthesia plus paralysis, and in some trauma, cardiac and C-section cases."},
+   {"kind": "myth", "header": "Myth 3: Shivering", "myth": "Shivering after surgery always means the patient is cold.", "fact": "Low temperature is common, so check it. But patients can shiver with a normal temp too. Warm them and treat the cause."},
+   {"kind": "myth", "header": "Myth 4: Propofol", "myth": "Propofol helps with pain.", "fact": "Propofol brings sleep but gives little or no pain relief. The patient still needs a pain plan."},
+   {"kind": "cta", "title": "Which one got you?", "body": "Comment the number. Then send this to your study group.", "button": "SAVE THIS FOR BOARDS"}
+  ],
+  "caption": "New year, new facts. Which of these 4 OR myths did you believe? 👀\nCricoid pressure, awareness, shivering and propofol for pain.\nComment the number of the one that got you 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #anesthesiastudent #mythvsfact #crna #srna #caa"
+ },
+ {
+  "date": "2027-01-04",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "Spotlight: Clinical logbook, start counting cases on day one (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "What ASC offers", "title": "Starting clinicals? Count from case one", "sub": "Why a logbook beats a notes app on day one."},
+   {"header": "The problem", "body": "By month three, nobody remembers how many art lines or peds cases they've done. Then a requirement check comes up."},
+   {"header": "What you log", "bullets": ["Case type, ASA class and airway", "Lines, blocks and special techniques", "Hours and the pearl you learned"]},
+   {"header": "How it helps on a clinical day", "bullets": ["See which cases you still need", "Ask for the right cases early", "Review your pearls before the next one"]},
+   {"header": "One rule", "body": "Log the case and the lesson. Never write down patient names, dates of birth or record numbers.", "pearl": "Follow your program's case log rules too."},
+   {"kind": "cta", "title": "Our Clinical Logbook", "body": "$9.99 at www.anesthesiastudyco.com", "button": "VISIT THE WEBSITE"}
+  ],
+  "caption": "How many art lines have you done? If you have to guess, swipe. 📒\nOur Clinical Logbook tracks cases, airways, lines, blocks, hours and the pearls you pick up.\nStarting clinicals this month? Comment CLINICALS and tag your clinical buddy 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #clinicals #anesthesiastudent #srna #caa #anesthesiastudyco"
+ },
+ {
+  "date": "2027-01-05",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "PONV risk: the 4 Apfel factors (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "PACU pearls", "title": "Who's going to throw up? 4 clues", "sub": "The simple PONV risk score, in one swipe."},
+   {"header": "The 4 risk factors", "bullets": ["Female", "Non-smoker", "History of PONV or motion sickness", "Opioids expected after surgery"]},
+   {"header": "Count them up", "big": "0 · 1 · 2 · 3 · 4", "body": "Each factor adds risk. Roughly 10%, 20%, 40%, 60% and 80%."},
+   {"header": "What changes with more points", "body": "Higher scores mean more prevention, often more than one antiemetic from different drug classes.", "pearl": "Your team's PONV protocol decides the drugs."},
+   {"header": "Lower the risk", "bullets": ["Cut opioids where you can", "Consider propofol TIVA over gas", "Keep the patient well hydrated"]},
+   {"kind": "cta", "title": "Score your next patient", "body": "Do it in preop. More study tools at www.anesthesiastudyco.com", "button": "SAVE FOR PREOP"}
+  ],
+  "caption": "Female, non-smoker, gets carsick, needs opioids after surgery. What's her PONV risk? 🤢\nFour factors, about 20% added with each one.\nComment your guess, then swipe to check 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #ponv #pacu #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2027-01-06",
+  "format": "brand",
+  "slot": "18:00",
+  "product": "Visual Anesthesia Medication Study Cards",
+  "label": "SPOTLIGHT",
+  "chip": "Med study cards",
+  "hook": "Can you name the drug's class, use and big risk?",
+  "kicker": "Drug questions come fast in the OR. Cards make the drill quick.",
+  "points_title": "One drug per card",
+  "points": [
+   "68 cards on common anesthesia drugs",
+   "Class, action, uses and key cautions",
+   "Quiz yourself between cases"
+  ],
+  "mockup": {
+   "type": "cards",
+   "title": "MED CARDS",
+   "labels": [
+    "Class",
+    "Action",
+    "Uses",
+    "Cautions"
+   ]
+  },
+  "where": "$9.99 at www.anesthesiastudyco.com",
+  "outro": "Drill the drugs before they ask.",
+  "tagline": "Study aid. Follow your preceptor's plan.",
+  "caption": "Your preceptor says \"Tell me about this drug.\" Ready? 💊\nOur Medication Study Cards: 68 common anesthesia drugs, one per card, with class, action, uses and cautions.\nComment the drug that always trips you up 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #pharmacology #anesthesiastudent #crna #srna #anesthesiastudyco"
+ },
+ {
+  "date": "2027-01-07",
+  "format": "carousel",
+  "slot": "18:00",
+  "topic": "Tourniquet release: 4 changes to expect (carousel)",
+  "slides": [
+   {"kind": "cover", "tag": "Ortho pearls", "title": "Tourniquet down: 4 things change fast", "sub": "Know them before the surgeon lets it go."},
+   {"header": "1. BP drops", "body": "Blood rushes back into the limb and waste products widen the blood vessels. Have fluids and a pressor ready."},
+   {"header": "2. ETCO2 rises", "body": "CO2 built up in the limb washes back into circulation. Expect a bump and adjust ventilation."},
+   {"header": "3. Potassium and acid rise", "bullets": ["Potassium can bump up", "Lactate rises and pH falls", "Usually brief, but watch the ECG"]},
+   {"header": "4. Temperature dips", "body": "Cold blood from the limb mixes back in. Keep the patient warm."},
+   {"header": "Ask before it goes down", "body": "Ask the surgeon to tell you before release, so you can watch the monitors closely.", "pearl": "Clots or fat can also travel after release. Watch for sudden changes."},
+   {"kind": "cta", "title": "Ortho rotation?", "body": "Save this. More study tools at www.anesthesiastudyco.com", "button": "SAVE FOR ORTHO"}
+  ],
+  "caption": "The surgeon lets the tourniquet down. What changes on your monitor? 🦵\nBP, ETCO2, potassium and temperature can all move in minutes.\nSave this, and comment which one you'd watch first 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #orthoanesthesia #tourniquet #anesthesiastudent #crna #srna"
+ },
+ {
+  "date": "2027-01-08",
+  "format": "brand",
+  "slot": "18:00",
+  "product": "BLS and ACLS training",
+  "label": "SPOTLIGHT",
+  "chip": "BLS + ACLS",
+  "hook": "Does your BLS or ACLS card expire this semester?",
+  "kicker": "Clinical sites check. Don't let a card hold up your rotation.",
+  "points_title": "Get it done",
+  "points": [
+   "BLS and ACLS training for healthcare students",
+   "Good for first-timers and renewals",
+   "Details and booking on our website"
+  ],
+  "mockup": {
+   "type": "bls",
+   "title": "BLS + ACLS",
+   "labels": [
+    "CPR",
+    "AED",
+    "Airway",
+    "Rhythms"
+   ]
+  },
+  "where": "Details at www.anesthesiastudyco.com",
+  "outro": "Check your card date tonight.",
+  "tagline": "Be ready before the first code",
+  "caption": "Quick check: when does your BLS or ACLS card expire? ⏰\nClinical sites want them current. We offer BLS and ACLS training for students, first-timers and renewals.\nTag a classmate whose card is about to expire 👇\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #bls #acls #anesthesiastudent #srna #anesthesiastudyco"
+ },
+ {
+  "date": "2027-01-09",
+  "format": "case",
+  "slot": "18:00",
+  "topic": "Agitated child in PACU after sevo: rule out hypoxia and pain first",
+  "series": "PACU case",
+  "vitals": [
+   {"label": "HR", "value": "142", "alarm": true},
+   {"label": "SpO2", "value": "95%"},
+   {"label": "RR", "value": "28"},
+   {"label": "BP", "value": "108/64"}
+  ],
+  "scene": "4-year-old after sevo for a short case. In PACU, thrashing, crying, not recognizing their parent.",
+  "question": "First move?",
+  "options": ["Sedate right away", "Check airway, O2 and pain", "Restrain and wait", "Give flumazenil"],
+  "correct": "B",
+  "why": "This could be emergence delirium, but rule out the dangerous causes first: low oxygen, high CO2, pain and a full bladder. Keep the child safe. If it is delirium, it usually passes, and your team may treat it.",
+  "pearl": "Agitation in PACU: rule out hypoxia and pain before calling it delirium.",
+  "cta": "Comment your pick",
+  "caption": "4-year-old in PACU, thrashing and doesn't know mom. Sedate or check first? 😣\nIt might be emergence delirium, but some causes can't be missed.\nComment A, B, C or D 👇 Follow for more cases\n\n📚 More at www.anesthesiastudyco.com 🔗 link in bio\n\n#anesthesia #pedsanesthesia #pacu #anesthesiastudent #crna #srna"
+ }
+]

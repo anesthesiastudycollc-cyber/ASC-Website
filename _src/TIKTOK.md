@@ -73,6 +73,7 @@ Media: https://cdn.jsdelivr.net/gh/anesthesiastudycollc-cyber/ASC-Website@<hash>
 | Dec 2-8 | 4,862 | not reported | +18 (56 total) | 0 | 18 posts, 104 likes. |
 | Dec 9-15 | 5,032 | not reported | +28 (84 total) | 9 | 16 posts, 141 likes. Views are lifetime views of posts published that week. Best views: MAC 739, "80+ videos" 537, CADET 525. TEG video: 6 of 9 shares. Since Dec 2 education carousels average about 410 views, case reels about 210, spotlights about 190. Saves and watch time are not returned by Metricool. |
 | Dec 16-22 | 3,370 (Dec 9-15 now 5,306) | not returned | +13 (97 total) | 2 | 15 posts, 57 likes, 0 comments. Best: Andrea's own phenylephrine video 645, NPO 2-4-6-8 carousel 442, Myth vs Fact 328, interscalene carousel 305, gift-guide 301. New Quick Case reels (Dec 21-22) only 110-144 views; spotlight carousels/reels ~130-140. Photo carousels still beat autopilot reels about 2:1, so week 3 leans carousel (5 carousels, 3 reels). |
+| Dec 23-29 (posts Dec 22-28) | 2,605 (Dec 15-21 now 3,144) | not returned | +8 (103 total) | 1 | 16 posts, 30 likes, 1 comment. Best: preceptor 5-questions carousel 559, ABG 4-step carousel 283 in its first day (10 likes), Andrea's own alarm-humor post 210. Case reels 89-145, Semester Reset brand posts 95-130, spotlights 110-161. Education carousels keep winning about 2-3:1, so week 4 is 8 carousels, 3 case reels, 2 brand reels. |
 
 ## Topic log (no repeats within 8 weeks)
 | Date | Slot | Format | Topic / angle |
@@ -147,3 +148,16 @@ Media: https://cdn.jsdelivr.net/gh/anesthesiastudycollc-cyber/ASC-Website@<hash>
 | 2026-12-31 | 18:00 | case | No CO2 waveform after intubation: esophageal until proven otherwise |
 | 2027-01-01 | 18:00 | carousel | MS MAIDS: room setup before every case (carousel) |
 | 2027-01-02 | 18:00 | carousel | Desaturation in the intubated patient: bag first, then DOPES (carousel) |
+| 2027-01-03 | 18:00 | carousel | Myth vs Fact: cricoid pressure, awareness, shivering, propofol and pain (carousel) |
+| 2027-01-04 | 10:00 | carousel | Peds vs adult airway: 5 differences (carousel) |
+| 2027-01-04 | 18:00 | carousel | Spotlight: Clinical logbook, start counting cases on day one (carousel) |
+| 2027-01-05 | 10:00 | case | Rising ETCO2 and crepitus during laparoscopy: subcutaneous CO2 |
+| 2027-01-05 | 18:00 | carousel | PONV risk: the 4 Apfel factors (carousel) |
+| 2027-01-06 | 10:00 | carousel | ASA physical status I-VI in one swipe (carousel) |
+| 2027-01-06 | 18:00 | brand | Spotlight: Visual Anesthesia Medication Study Cards |
+| 2027-01-07 | 10:00 | case | Post-dural puncture headache: positional headache after a spinal |
+| 2027-01-07 | 18:00 | carousel | Tourniquet release: 4 changes to expect (carousel) |
+| 2027-01-08 | 10:00 | carousel | Oxygen pipeline failure: what to do (carousel) |
+| 2027-01-08 | 18:00 | brand | Spotlight: BLS and ACLS training |
+| 2027-01-09 | 10:00 | carousel | Beach chair: why BP at the arm isn't BP at the brain (carousel) |
+| 2027-01-09 | 18:00 | case | Agitated child in PACU after sevo: rule out hypoxia and pain first |
